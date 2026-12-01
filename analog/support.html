@@ -95,9 +95,9 @@
     <p>
       AnaLog is a logbook for film photography: track a roll from the fridge
       through loading, shooting, the lab and scanning, log each frame with its
-      exposure, and export the whole roll's metadata to Lightroom or Capture One
-      when the scans come back — that last step finishes on a Mac, with a free
-      companion app.
+      exposure, and write the whole roll's metadata into your scans when they come
+      back — for Lightroom, Capture One, DaVinci Resolve or any other editor. That
+      last step finishes on a Mac, with a free companion app.
     </p>
 
     <h2>📩 Contact</h2>
@@ -146,7 +146,7 @@
         <td class="state">Sidecars only</td>
         <td>
           Your files are not touched. Only the title, caption and keywords reach
-          Lightroom — it takes everything else from the RAW itself.
+          Lightroom or Capture One — they take everything else from the RAW itself.
         </td>
       </tr>
       <tr>
@@ -179,8 +179,10 @@
       <tr>
         <td class="state">Write into the files</td>
         <td>
-          Everything goes straight into the photographs, the film camera included.
-          Nothing else is left in the folder.
+          Everything goes straight into the photographs: the shot data, the film
+          camera, a title, your note as the caption, and keywords for the roll, the
+          film and the camera. The files are changed in place, so pick this only if
+          you have copies elsewhere.
         </td>
       </tr>
       <tr>
@@ -198,6 +200,11 @@
       <strong>You do not have to pick this yourself:</strong> drop a folder of
       JPEGs and the app switches, and says that it did.
     </p>
+    <p>
+      <strong>Running it again on the same folder is safe.</strong> Keywords are not
+      doubled, the original scan date is kept, and a caption you wrote yourself is
+      left alone on any frame that has no note in AnaLog.
+    </p>
 
     <p>
       <strong><a href="https://github.com/alekperez/AnaLog-Metadata/releases/latest">Download AnaLog Metadata</a></strong>
@@ -206,14 +213,16 @@
     <div>
       <span class="pill">Nothing else to install</span>
       <span class="pill">Notarised by Apple</span>
-      <span class="pill">Your originals are kept</span>
+      <span class="pill">Your RAWs are always backed up</span>
       <span class="pill">Works offline</span>
     </div>
     <p>
       Everything happens on your Mac — the app makes no network connections. Your
-      original scans are always kept, either in an <strong>Original RAWs</strong>
+      RAW originals are always kept, either in an <strong>Original RAWs</strong>
       folder or as <strong>_original</strong> copies beside each file, depending
-      on the mode you pick. Metadata is written using
+      on the mode you pick. Finished photographs are kept in
+      <strong>Original Photos</strong> when you choose <em>Write into copies</em>.
+      Metadata is written using
       <a href="https://exiftool.org">ExifTool</a> by Phil Harvey, which is
       included, so there is nothing to set up first.
     </p>
@@ -222,11 +231,11 @@
     <p>
       If you shoot RAW, there is one thing the first pass cannot do: write the film
       camera into the file. Run AnaLog Metadata a second time on your finished
-      exports and it goes in — along with anything Lightroom or Negative Lab Pro
-      dropped on the way.
+      exports and it goes in — along with a title, your note and keywords, and
+      anything your editor or Negative Lab Pro dropped on the way.
     </p>
     <ol>
-      <li>Run your RAW scans through as usual, and develop them in Lightroom.</li>
+      <li>Run your RAW scans through as usual, and develop them in your editor.</li>
       <li>Export as you normally would. <strong>The filenames do not matter.</strong></li>
       <li>Open the same <strong>.analog</strong> file again and drop the folder of exports.</li>
     </ol>
@@ -235,6 +244,14 @@
       which AnaLog wrote into the RAW on the first pass and Lightroom carried
       through — so whatever your export preset renamed them to makes no difference.
       Files it cannot place are named and left alone rather than guessed at.
+    </p>
+    <p>
+      <strong>Exports that keep the scan's name are matched by name instead</strong>
+      — DaVinci Resolve does this, turning <code>DSC06613.ARW</code> into
+      <code>DSC06613.tif</code> and <code>DSC06613.jpg</code>. A TIFF master and a JPEG
+      of the same frame both get the data, they can sit in the same folder, and the
+      <strong>.analog</strong> file you made for the RAWs works for them as it is.
+      You do not even need to have run the RAWs first.
     </p>
     <p>
       <strong>If a lab sends you JPEGs</strong> and you never touch a RAW at all,
@@ -358,7 +375,8 @@
       it knows about the roll — every frame, its exposure, its date and its location.
       <strong>AnaLog Metadata</strong>, a free companion app for macOS, is what turns
       that into something your editor can read: sidecar files for Lightroom or Capture
-      One, or the data written straight into your scans. You choose which, on the Mac.
+      One, or the data written straight into your scans and finished photographs. You
+      choose which, on the Mac.
       The helper installs nothing on your system and the download is linked in AnaLog
       under Settings.
     </p>

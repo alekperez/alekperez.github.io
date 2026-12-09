@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 7,
-  "updatedAt": "2026-08-05",
+  "catalogVersion": 8,
+  "updatedAt": "2026-12-09",
   "films": [
     {
       "brand": "Kodak",
@@ -300,6 +300,32 @@
         "fuji|200",
         "fujicolor|200",
         "fuji|fujicolor 200"
+      ]
+    },
+    {
+      "brand": "Fujifilm",
+      "name": "400",
+      "iso": 400,
+      "process": "C-41",
+      "isColor": true,
+      "defaultFrames": 36,
+      "profile": "negative",
+      "imageName": "fujifilm_400",
+      "format": "35mm",
+      "description": "Fujifilm 400 is a daylight-balanced color negative film with fine grain and enhanced color. Its extra speed over Fujifilm 200 makes it an easy everyday choice for overcast days, shade and indoor light.",
+      "keyFeatures": [
+        "Everyday ISO 400 color film",
+        "Daylight balanced",
+        "Fine grain for its speed",
+        "Enhanced, vivid color",
+        "Handles overcast days and shade"
+      ],
+      "dataSheetURL": null,
+      "discontinued": false,
+      "aliases": [
+        "fuji|400",
+        "fujicolor|400",
+        "fuji|fujicolor 400"
       ]
     },
     {

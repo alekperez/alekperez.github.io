@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 8,
+  "catalogVersion": 9,
   "updatedAt": "2026-12-09",
   "films": [
     {
@@ -311,6 +311,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "fujifilm_400",
+      "imageURL": "https://alekperez.github.io/analog/films/fujifilm_400.png",
       "format": "35mm",
       "description": "Fujifilm 400 is a daylight-balanced color negative film with fine grain and enhanced color. Its extra speed over Fujifilm 200 makes it an easy everyday choice for overcast days, shade and indoor light.",
       "keyFeatures": [

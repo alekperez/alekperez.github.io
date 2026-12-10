@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 9,
-  "updatedAt": "2026-12-09",
+  "catalogVersion": 10,
+  "updatedAt": "2026-12-10",
   "films": [
     {
       "brand": "Kodak",
@@ -12,7 +12,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "kodak_gold_200",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Gold 200 is a classic consumer color negative film with warm tones, pleasant contrast, and forgiving exposure latitude. It delivers vibrant colors and a nostalgic film look, making it a versatile choice for everyday photography and sunny outdoor scenes.",
       "keyFeatures": [
         "Warm, vibrant color rendition",
@@ -36,7 +36,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "kodak_portra_400",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional Portra 400 is a highly versatile color negative film known for natural color reproduction, soft contrast, and excellent skin tones. With fine grain and wide exposure latitude, it performs reliably in a wide range of lighting conditions and is widely used for portrait and lifestyle photography.",
       "keyFeatures": [
         "Natural color and excellent skin tones",
@@ -60,7 +60,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "kodak_ektar_100",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional Ektar 100 is a daylight-balanced color negative film known for extremely fine grain, high sharpness, and vibrant color saturation. It is especially well suited for landscape, nature, and scanning workflows where clean color and maximum detail are desired.",
       "keyFeatures": [
         "Ultra-fine grain color negative film",
@@ -85,7 +85,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "kodak_portra_160",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional Portra 160 is a daylight-balanced color negative film with very fine grain, soft contrast, and especially natural skin tones. It is a strong choice for portrait, fashion, and commercial work when you want a clean and refined look.",
       "keyFeatures": [
         "Very fine grain",
@@ -158,7 +158,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "cinestill_800t",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "CineStill 800T is a tungsten-balanced color negative film made for low light, night scenes, and artificial lighting. It is known for its cinematic look, strong neon response, and distinctive halation around bright highlights.",
       "keyFeatures": [
         "Tungsten balanced for artificial light",
@@ -185,7 +185,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "cinestill_400d",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "CineStill 400D is a daylight-balanced color negative film with fine grain, warm skin tones, and a wide dynamic range. It is designed to be highly versatile and works well for everything from daylight street shooting to indoor available light photography.",
       "keyFeatures": [
         "Daylight balanced color negative film",
@@ -209,7 +209,7 @@
       "defaultFrames": 36,
       "profile": "blackWhite",
       "imageName": "ilford_hp5_plus_400",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford HP5 Plus 400 is a classic black and white film known for flexibility, dependable contrast, and strong push-processing performance. It is a favorite for documentary, street, travel, and low-light photography.",
       "keyFeatures": [
         "Classic ISO 400 black and white film",
@@ -235,7 +235,7 @@
       "defaultFrames": 36,
       "profile": "blackWhite",
       "imageName": "ilford_delta_100_professional",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford Delta 100 Professional is a fine-grain black and white film built for maximum sharpness and clean tonality. It is especially well suited for landscapes, architecture, and detail-rich scenes where image quality is the priority.",
       "keyFeatures": [
         "Very fine grain black and white film",
@@ -260,7 +260,7 @@
       "defaultFrames": 36,
       "profile": "blackWhite",
       "imageName": "ilford_xp2_super_400",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford XP2 Super 400 is a black and white film with fine grain, wide tonal range, and excellent exposure latitude. It is an easy all-round choice for photographers who want monochrome results with a forgiving and versatile character.",
       "keyFeatures": [
         "Fine grain black and white film",
@@ -338,7 +338,7 @@
       "defaultFrames": 36,
       "profile": "negative",
       "imageName": "fujifilm_pro_400h",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Fujifilm Pro 400H is a professional color negative film known for soft color, wide latitude, and beautiful skin tones. It has long been appreciated for portrait, wedding, and natural-light photography where a gentle and airy look is desired.",
       "keyFeatures": [
         "Professional ISO 400 color film",
@@ -363,7 +363,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional Tri-X 400 is a classic black and white film known for pronounced grain, strong contrast, and exceptional push-processing performance. It has been a staple of documentary, street, and reportage photography for decades and holds up well in difficult light.",
       "keyFeatures": [
         "Iconic ISO 400 black and white film",
@@ -388,7 +388,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional T-Max 400 is a modern black and white film built on a T-grain emulsion, giving noticeably finer grain and higher sharpness than traditional films of the same speed. It suits photographers who want ISO 400 flexibility with a clean, detailed rendering.",
       "keyFeatures": [
         "Modern T-grain emulsion",
@@ -412,7 +412,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "negative",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional Portra 800 is the fastest film in the Portra family, made for low light and indoor work while keeping the natural skin tones the line is known for. It buys extra shutter speed when light runs short, with finer grain than its speed would suggest.",
       "keyFeatures": [
         "ISO 800 for low light",
@@ -435,7 +435,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "slide",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional Ektachrome E100 is a daylight-balanced color reversal film with clean neutral color, extremely fine grain, and moderate contrast. Relaunched in 2018, it offers a more restrained alternative to heavily saturated slide films.",
       "keyFeatures": [
         "ISO 100 color slide film",
@@ -459,7 +459,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford FP4 Plus 125 is a medium-speed black and white film with fine grain, high sharpness, and a classic traditional look. Its wide exposure latitude makes it forgiving to shoot and a strong choice for landscape, still life, and studio work.",
       "keyFeatures": [
         "Medium-speed ISO 125 film",
@@ -483,7 +483,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford Pan F Plus 50 is a slow black and white film delivering extremely fine grain and outstanding sharpness. The low speed asks for good light or a tripod, and rewards it with very clean, detailed negatives.",
       "keyFeatures": [
         "Extremely fine grain",
@@ -507,7 +507,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford Delta 3200 Professional is a high-speed black and white film designed to be rated at EI 3200, though its true sensitivity sits closer to ISO 1000. It makes handheld shooting possible well after dark, at the cost of pronounced grain.",
       "keyFeatures": [
         "High-speed film for very low light",
@@ -531,7 +531,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kentmere Pan 400 is an affordable black and white film from Harman offering medium contrast, moderate grain, and dependable results. It is a practical everyday option for shooters who want to work through a lot of film without a high cost per roll.",
       "keyFeatures": [
         "Affordable ISO 400 black and white film",
@@ -555,7 +555,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "slide",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Fujifilm Velvia 50 is a daylight-balanced color reversal film celebrated for extremely high saturation, punchy contrast, and very fine grain. Its narrow exposure latitude demands accurate metering, which is part of why it has such a devoted following among landscape photographers.",
       "keyFeatures": [
         "ISO 50 color slide film",
@@ -580,7 +580,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "slide",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Fujifilm Provia 100F is a daylight-balanced color reversal film with natural color, extremely fine grain, and more forgiving contrast than Velvia. It is the more versatile of Fujifilm's slide films and handles portraits, travel, and general work well.",
       "keyFeatures": [
         "ISO 100 color slide film",
@@ -605,7 +605,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "negative",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Harman Phoenix 200 is Harman's own color negative film, made in the UK and released as an openly experimental product. It gives high contrast, strong grain, and vivid unconventional color, with narrow latitude that rewards careful exposure in good light.",
       "keyFeatures": [
         "Experimental ISO 200 color negative film",
@@ -629,7 +629,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "negative",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Lomography Color Negative 400 is a versatile daylight-balanced color negative film with saturated color, fine grain, and good exposure latitude. It handles a wide range of light and suits everyday shooting, travel, and street photography.",
       "keyFeatures": [
         "ISO 400 all-round color film",
@@ -679,7 +679,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kodak Professional T-Max 100 is a slow black and white film built on a T-grain emulsion, delivering extremely fine grain and very high sharpness. It is a strong choice when detail matters most, such as landscape, architecture, and studio work.",
       "keyFeatures": [
         "Extremely fine grain",
@@ -704,7 +704,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford Delta 400 Professional is a black and white film using a core-shell emulsion to give finer grain and higher sharpness than traditional films of the same speed. It sits between Delta 100 and Delta 3200 as the flexible middle option in the range.",
       "keyFeatures": [
         "ISO 400 core-shell emulsion",
@@ -728,7 +728,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "negative",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "CineStill 50D is a daylight-balanced color negative film with extremely fine grain, high sharpness, and natural color. As the slowest film in the CineStill line it is made for bright light, and rewards it with the cleanest results of the three.",
       "keyFeatures": [
         "ISO 50 daylight balanced",
@@ -752,7 +752,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Fujifilm Neopan 100 Acros II is a fine-grain black and white film known for smooth tonality, high sharpness, and outstanding reciprocity characteristics. It holds exposure remarkably well on very long shutter times, making it a favorite for night and long-exposure work.",
       "keyFeatures": [
         "Very fine grain black and white film",
@@ -802,7 +802,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Fomapan 100 Classic is an affordable traditional black and white film from the Czech Republic with fine grain and a classic tonal look. Its old-style emulsion gives a distinctly vintage rendering at a low cost per roll.",
       "keyFeatures": [
         "Affordable ISO 100 black and white film",
@@ -827,7 +827,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Fomapan 400 Action is an affordable high-speed black and white film with a traditional emulsion and noticeable grain. It is made for handheld shooting in poorer light and suits documentary and street work on a budget.",
       "keyFeatures": [
         "Affordable ISO 400 black and white film",
@@ -852,7 +852,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Kentmere Pan 100 is an affordable medium-speed black and white film from Harman with fine grain and moderate contrast. It pairs with Pan 400 as the slower, cleaner option for good light.",
       "keyFeatures": [
         "Affordable ISO 100 black and white film",
@@ -876,7 +876,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "negative",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Lomography Color Negative 800 is a high-speed daylight-balanced color negative film with saturated color and surprisingly fine grain for its speed. It extends shooting into evening and indoor light without giving up the punchy Lomography look.",
       "keyFeatures": [
         "ISO 800 for low light",
@@ -900,7 +900,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "CineStill BwXX is Kodak's Double-X motion picture stock, a traditional black and white film that has been in continuous production since 1959. It gives classic grain and rich contrast, and is rated ISO 250 in daylight and 200 under tungsten light.",
       "keyFeatures": [
         "Kodak Double-X motion picture stock",
@@ -926,7 +926,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford SFX 200 is a medium-speed black and white film with extended sensitivity into the near-infrared. Used with a deep red filter it renders foliage bright and skies dark, producing a distinctive surreal effect that ordinary film cannot.",
       "keyFeatures": [
         "ISO 200 black and white film",
@@ -950,7 +950,7 @@
       "isColor": false,
       "defaultFrames": 36,
       "profile": "blackWhite",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Ilford Ortho Plus 80 is an orthochromatic black and white film that is insensitive to red light, rendering reds much darker than a normal film would. It has extremely fine grain and high sharpness, and can be developed under a red safelight.",
       "keyFeatures": [
         "ISO 80 orthochromatic film",
@@ -974,7 +974,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "negative",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "LomoChrome Purple is a color-shifting negative film that turns greens into vivid purples and alters the rest of the palette in unpredictable ways. It has no single correct speed and is meant to be rated anywhere from ISO 100 to 400, with higher ratings giving stronger color shifts.",
       "keyFeatures": [
         "Color-shifting effect film",
@@ -999,7 +999,7 @@
       "isColor": true,
       "defaultFrames": 36,
       "profile": "slide",
-      "format": "35mm",
+      "format": "35mm, 120",
       "description": "Fujifilm Velvia 100 is a daylight-balanced color reversal film with high saturation and fine grain, offering a stop more speed than Velvia 50 with slightly gentler contrast. It keeps the vivid Velvia character while being a little easier to shoot handheld.",
       "keyFeatures": [
         "ISO 100 color slide film",
